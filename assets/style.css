@@ -1,0 +1,138 @@
+.hero {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 25px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: .9;
+}
+
+.stButton > button {
+    height: 52px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+textarea {
+    font-size: 17px !important;
+}
+
+/* Metric Card */
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 18px;
+    border-radius: 15px;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Metric Label */
+[data-testid="stMetricLabel"] p {
+    color: #6B7280 !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+}
+
+/* Metric Value */
+[data-testid="stMetricValue"] {
+    color: #111827 !important;
+    font-size: 30px !important;
+    font-weight: 700 !important;
+}
+
+.stDataFrame {
+    border-radius: 12px;
+    overflow: hidden;
+}
+/* Scrollbar */
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#2563eb;
+border-radius:20px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"]{
+background:#f8fafc;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"]{
+border-radius:15px;
+overflow:hidden;
+}
+
+/* Smooth Animations */
+*{
+transition:0.5s;
+}
+/* Sidebar Background */
+section[data-testid="stSidebar"] {
+    background: #111827;
+}
+
+/* Sidebar Titles */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] h4 {
+    color: white !important;
+}
+
+/* Sidebar Normal Text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] li,
+section[data-testid="stSidebar"] div {
+    color: #E5E7EB !important;
+}
+/* Sidebar Metric Labels */
+section[data-testid="stSidebar"] [data-testid="stMetricLabel"] p {
+    color: white !important;
+}
+
+/* Sidebar Metric Values */
+section[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+    color: #60A5FA !important;
+    font-weight: bold;
+}
+/* Sidebar Metric Card */
+section[data-testid="stSidebar"] [data-testid="stMetric"] {
+    background: #1F2937 !important;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* Metric Label */
+section[data-testid="stSidebar"] [data-testid="stMetricLabel"] {
+    color: white !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stMetricLabel"] p {
+    color: white !important;
+}
+
+/* Metric Value */
+section[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+    color: #60A5FA !important;
+    font-weight: 700 !important;
+    font-size: 20px !important;
+}
