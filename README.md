@@ -1,8 +1,21 @@
-# 📧 Smart Email Spam Detector
-
-> **Intern ID:** **CITS1534**
+# 📧 Smart Email Spam Detector using Machine Learning & NLP
 
 A professional **Machine Learning** web application that classifies email messages as **Spam** or **Ham (Not Spam)** using **Natural Language Processing (NLP)** and a trained **Scikit-learn** model. The application features a modern **Streamlit** interface with interactive visualizations, providing users with prediction confidence and spam probability in real time.
+
+---
+
+---
+
+## 📌 Internship Project Details
+
+| Category | Details |
+|----------|---------|
+| Intern ID | CITS1534 |
+| Full Name | LIJINAVIJAYAN K |
+| No. of Weeks | 8 Weeks |
+| Project Name | Smart Email Spam Detector |
+| Domain | Artificial Intelligence & Data Science |
+| Technology | Machine Learning, NLP, Streamlit |
 
 ---
 
@@ -16,6 +29,23 @@ A professional **Machine Learning** web application that classifies email messag
 - ⚡ Real-time prediction
 - 💻 Clean, responsive, and user-friendly interface
 - 📈 Interactive charts powered by Plotly
+
+---
+
+---
+
+## 🎯 Project Scope
+
+The objective of this project is to develop an intelligent email spam detection system using Machine Learning and Natural Language Processing techniques.
+
+The system analyzes email text, extracts meaningful features using TF-IDF Vectorization, and classifies messages into:
+
+- 📧 Spam Emails
+- ✅ Ham (Legitimate) Emails
+
+The application provides real-time predictions with confidence scores and probability visualization through an interactive Streamlit dashboard.
+
+The project demonstrates the practical implementation of NLP, text classification, machine learning model deployment, and user-friendly AI application development.
 
 ---
 
